@@ -1,0 +1,37 @@
+.page-wrapper{
+     width:80%;
+     max-width: 1200px;
+     margin: auto;
+}
+.intro{
+    height: 550px;
+}
+#desing-archives{
+    display: none;
+}
+#zen-intro header{
+    background-color: black;
+    color:azure
+}
+#zen-intro h1 #zen-intro h2{
+    display: inline-block;
+}
+#zen-intro header{
+     margin-left: 1em;
+     margin-right: 1em;
+}
+aside ul{
+    list-style-type: none;
+}
+aside ul li{
+    margin: 1em;
+    text-align: center;
+}
+.main footer{
+    margin: 4%;
+}
+.main footer a{
+    border: solid 2px;
+    padding: 0.5em;
+    display: inline-block;
+}
